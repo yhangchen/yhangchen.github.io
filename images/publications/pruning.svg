@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="Palatino, Georgia, serif" font-size="26" text-anchor="middle" fill="#222a35">
+ <defs>
+  <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path fill="#485460" d="M0 0L8 4L0 8Z"/></marker>
+ </defs>
+ <rect width="720" height="400" fill="white"/>
+ <g transform="translate(0 13)">
+ <text x="148" y="44" fill="#222a35" font-size="34" font-weight="700">Dense network</text>
+ </g>
+ <g transform="translate(0 32)">
+ <path d="M42 82L148 82" fill="none" stroke="#aab5c2" stroke-width="1.6"/>
+ <path d="M42 82L148 134" fill="none" stroke="#aab5c2" stroke-width="1.6"/>
+ <path d="M42 82L148 186" fill="none" stroke="#aab5c2" stroke-width="1.6"/>
+ <path d="M42 82L148 238" fill="none" stroke="#aab5c2" stroke-width="1.6"/>
+ <path d="M42 134L148 82" fill="none" stroke="#aab5c2" stroke-width="1.6"/>
+ <path d="M42 134L148 134" fill="none" stroke="#aab5c2" stroke-width="1.6"/>
+ <path d="M42 134L148 186" fill="none" stroke="#aab5c2" stroke-width="1.6"/>
+ <path d="M42 134L148 238" fill="none" stroke="#aab5c2" stroke-width="1.6"/>
+ <path d="M42 186L148 82" fill="none" stroke="#aab5c2" stroke-width="1.6"/>
+ <path d="M42 186L148 134" fill="none" stroke="#aab5c2" stroke-width="1.6"/>
+ <path d="M42 186L148 186" fill="none" stroke="#aab5c2" stroke-width="1.6"/>
+ <path d="M42 186L148 238" fill="none" stroke="#aab5c2" stroke-width="1.6"/>
+ <path d="M42 238L148 82" fill="none" stroke="#aab5c2" stroke-width="1.6"/>
+ <path d="M42 238L148 134" fill="none" stroke="#aab5c2" stroke-width="1.6"/>
+ <path d="M42 238L148 186" fill="none" stroke="#aab5c2" stroke-width="1.6"/>
+ <path d="M42 238L148 238" fill="none" stroke="#aab5c2" stroke-width="1.6"/>
+ <path d="M148 82L254 82" fill="none" stroke="#aab5c2" stroke-width="1.6"/>
+ <path d="M148 82L254 134" fill="none" stroke="#aab5c2" stroke-width="1.6"/>
+ <path d="M148 82L254 186" fill="none" stroke="#aab5c2" stroke-width="1.6"/>
+ <path d="M148 82L254 238" fill="none" stroke="#aab5c2" stroke-width="1.6"/>
+ <path d="M148 134L254 82" fill="none" stroke="#aab5c2" stroke-width="1.6"/>
+ <path d="M148 134L254 134" fill="none" stroke="#aab5c2" stroke-width="1.6"/>
+ <path d="M148 134L254 186" fill="none" stroke="#aab5c2" stroke-width="1.6"/>
+ <path d="M148 134L254 238" fill="none" stroke="#aab5c2" stroke-width="1.6"/>
+ <path d="M148 186L254 82" fill="none" stroke="#aab5c2" stroke-width="1.6"/>
+ <path d="M148 186L254 134" fill="none" stroke="#aab5c2" stroke-width="1.6"/>
+ <path d="M148 186L254 186" fill="none" stroke="#aab5c2" stroke-width="1.6"/>
+ <path d="M148 186L254 238" fill="none" stroke="#aab5c2" stroke-width="1.6"/>
+ <path d="M148 238L254 82" fill="none" stroke="#aab5c2" stroke-width="1.6"/>
+ <path d="M148 238L254 134" fill="none" stroke="#aab5c2" stroke-width="1.6"/>
+ <path d="M148 238L254 186" fill="none" stroke="#aab5c2" stroke-width="1.6"/>
+ <path d="M148 238L254 238" fill="none" stroke="#aab5c2" stroke-width="1.6"/>
+ <circle cx="42" cy="82" r="11" fill="#296bbb"/>
+ <circle cx="42" cy="134" r="11" fill="#296bbb"/>
+ <circle cx="42" cy="186" r="11" fill="#296bbb"/>
+ <circle cx="42" cy="238" r="11" fill="#296bbb"/>
+ <circle cx="148" cy="82" r="11" fill="#188476"/>
+ <circle cx="148" cy="134" r="11" fill="#188476"/>
+ <circle cx="148" cy="186" r="11" fill="#188476"/>
+ <circle cx="148" cy="238" r="11" fill="#188476"/>
+ <circle cx="254" cy="82" r="11" fill="#c24c45"/>
+ <circle cx="254" cy="134" r="11" fill="#c24c45"/>
+ <circle cx="254" cy="186" r="11" fill="#c24c45"/>
+ <circle cx="254" cy="238" r="11" fill="#c24c45"/>
+ </g>
+ <g transform="translate(0 13)">
+ <text x="570" y="44" fill="#222a35" font-size="34" font-weight="700">Random ticket</text>
+ </g>
+ <g transform="translate(0 32)">
+ <path d="M464 82L570 82" fill="none" stroke="#296bbb" stroke-width="3"/>
+ <path d="M464 82L570 238" fill="none" stroke="#296bbb" stroke-width="3"/>
+ <path d="M464 134L570 134" fill="none" stroke="#296bbb" stroke-width="3"/>
+ <path d="M464 134L570 186" fill="none" stroke="#296bbb" stroke-width="3"/>
+ <path d="M464 186L570 134" fill="none" stroke="#296bbb" stroke-width="3"/>
+ <path d="M464 238L570 82" fill="none" stroke="#296bbb" stroke-width="3"/>
+ <path d="M464 238L570 238" fill="none" stroke="#296bbb" stroke-width="3"/>
+ <path d="M570 82L676 186" fill="none" stroke="#296bbb" stroke-width="3"/>
+ <path d="M570 134L676 134" fill="none" stroke="#296bbb" stroke-width="3"/>
+ <path d="M570 186L676 82" fill="none" stroke="#296bbb" stroke-width="3"/>
+ <path d="M570 186L676 238" fill="none" stroke="#296bbb" stroke-width="3"/>
+ <path d="M570 238L676 186" fill="none" stroke="#296bbb" stroke-width="3"/>
+ <circle cx="464" cy="82" r="11" fill="#296bbb"/>
+ <circle cx="464" cy="134" r="11" fill="#296bbb"/>
+ <circle cx="464" cy="186" r="11" fill="#296bbb"/>
+ <circle cx="464" cy="238" r="11" fill="#296bbb"/>
+ <circle cx="570" cy="82" r="11" fill="#188476"/>
+ <circle cx="570" cy="134" r="11" fill="#188476"/>
+ <circle cx="570" cy="186" r="11" fill="#188476"/>
+ <circle cx="570" cy="238" r="11" fill="#188476"/>
+ <circle cx="676" cy="82" r="11" fill="#c24c45"/>
+ <circle cx="676" cy="134" r="11" fill="#c24c45"/>
+ <circle cx="676" cy="186" r="11" fill="#c24c45"/>
+ <circle cx="676" cy="238" r="11" fill="#c24c45"/>
+ </g>
+ <g transform="translate(0 45)">
+ <text x="359" y="108" fill="#222a35" font-size="29" font-weight="700">Layerwise</text>
+ <text x="359" y="141" fill="#222a35" font-size="29" font-weight="400">sampling</text>
+ <path d="M283 159H437" fill="none" stroke="#485460" stroke-width="2" marker-end="url(#arrow)"/>
+ </g>
+ <g transform="translate(0 62)">
+ <path d="M24 243H696" fill="none" stroke="#aab5c2" stroke-width="1"/>
+ <text x="146" y="290" fill="#296bbb" font-size="34" font-weight="700">Prune</text>
+ <text x="359" y="290" fill="#188476" font-size="34" font-weight="700">Retrain</text>
+ <text x="575" y="290" fill="#c24c45" font-size="34" font-weight="700">Evaluate</text>
+ <path d="M215 282H279" fill="none" stroke="#485460" stroke-width="2" marker-end="url(#arrow)"/>
+ <path d="M435 282H491" fill="none" stroke="#485460" stroke-width="2" marker-end="url(#arrow)"/>
+ </g>
+</svg>
