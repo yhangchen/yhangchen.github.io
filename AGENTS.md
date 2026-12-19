@@ -1,0 +1,1 @@
+For website updates, set the footer’s “Last updated” date on each changed page to the actual edit date in America/Los_Angeles before committing or publishing. Update both the visible English date and the ISO datetime attribute. Preserve original post and news dates.
