@@ -1,0 +1,8 @@
+[submodule "projects/respo"]
+	path = projects/respo
+	url = https://github.com/yhangchen/ReSPO.git
+	branch = main
+[submodule "projects/recast"]
+	path = projects/recast
+	url = https://github.com/yhangchen/ReCAST.git
+	branch = main
